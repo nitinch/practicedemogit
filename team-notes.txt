@@ -1,2 +1,3 @@
 Campus events notes
 A:repository created
+B:homepage should display
